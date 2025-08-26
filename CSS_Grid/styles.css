@@ -1,0 +1,53 @@
+/*consists of a header, a main content area with fixed-width navigation on the
+left, content in the middle and a fixed-width sidebar on the right and then a
+footer*/
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: grid;
+  height: 100vh;
+  grid-template-columns: 1fr 5fr;
+  grid-template-rows: 2fr 10fr 2fr;
+}
+
+/* .box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 100px;
+} */
+header {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+main {
+  grid-column-start: 2;
+  grid-column-end: -1;
+  grid-row-start: 2;
+  grid-row-end: 3;
+}
+footer {
+  grid-column-start: 2;
+  grid-column-end: -1;
+  grid-row-start: 3;
+  grid-row-end: -1;
+}
+.navigation {
+  flex-direction: column-reverse;
+  grid-column-start: 1;
+  grid-column-end: 2;
+  grid-row-start: 0;
+  grid-row-end: 0;
+}
+header,
+.navigation,
+main,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,3 @@
+Simple selectors to target larger issues
+repeat() takes 2 inputs, no of times to repeat then what unit to repeat, e.g. repeat(3,1fr)
+can also do repeat(auto-fit, minmax(200px, 1fr)) which will set grid column to a minimum of 200 px, and will fit as many as possible on the screen.
